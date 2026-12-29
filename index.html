@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An origin-aware dropdown panel with a smooth scale transition.">
+    <title>Menu Dropdown</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="demo">
+      <section class="component-shell" aria-label="Menu dropdown demo">
+        <div class="preview-stage">
+          <div class="stage-inner p2-stage-inner">
+            <button
+              type="button"
+              class="btn-animate"
+              id="menuToggle"
+              aria-controls="dropdownPanel"
+              aria-expanded="true"
+            >Toggle menu</button>
+            <div class="surface p2-dropdown is-open" id="dropdownPanel" aria-hidden="false">
+              <div class="skeleton s1"></div>
+              <div class="skeleton s2"></div>
+              <div class="skeleton s3"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
